@@ -1,59 +1,197 @@
-/* Page design */
+
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #f4f6f8;
-    margin: 30px;
-    color: #222;
+    background: #f1f5f9;
+    color: #333;
 }
 
-h2 {
-    color: #205477;
+/* Side Navigation */
+.sidebar {
+    width: 200px;
+    height: 100%;
+    background: #1e3a5f;
+    position: fixed;
+    padding-top: 20px;
 }
 
-form, #tableContainer {
-    background-color: white;
-    padding: 18px;
-    max-width: 500px;
-    border-radius: 8px;
-    margin-bottom: 18px;
-}
-
-input {
-    padding: 8px;
-    margin: 5px;
-}
-
-button {
-    background-color: #287db0;
+.sidebar h2 {
     color: white;
-    border: none;
-    padding: 10px 14px;
-    margin: 5px 3px;
-    cursor: pointer;
-    border-radius: 4px;
-}
-
-button:hover {
-    background-color: #174d70;
-}
-
-table {
-    border-collapse: collapse;
-    width: 300px;
-    margin-top: 15px;
-}
-
-th, td {
-    border: 1px solid #777;
-    padding: 10px;
     text-align: center;
 }
 
-th {
-    background-color: #205477;
+.sidebar a {
+    display: block;
     color: white;
+    padding: 15px;
+    text-decoration: none;
 }
 
-#result {
+.sidebar a:hover {
+    background: #4682b4;
+}
+
+/* Main Content */
+.content {
+    margin-left: 200px;
+}
+
+/* 1. Background Image */
+.home {
+    height: 400px;
+    background: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.5);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* General Sections */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #1e3a5f;
+}
+
+/* 2. Login Form */
+.login {
+    background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200") center/cover;
+}
+
+.login-box {
+    background: rgba(255,255,255,0.9);
+    padding: 25px;
+    width: 250px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px;
+    border: none;
+    background: #1e3a5f;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #4682b4;
+}
+
+/* 3. Slideshow */
+#slide {
+    width: 80%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#caption {
     font-weight: bold;
+}
+
+/* 4. Profile Card */
+.profile-card {
+    background: white;
+    padding: 25px;
+    max-width: 300px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* 5. Progress Bar */
+.progress {
+    background: #ddd;
+    width: 80%;
+    margin: 10px auto 20px;
+    border-radius: 10px;
+}
+
+.bar {
+    background: #4682b4;
+    color: white;
+    padding: 5px 0;
+    border-radius: 10px;
+}
+
+/* 6. FAQ */
+.question {
+    width: 80%;
+    display: block;
+    margin: 10px auto 0;
+    text-align: left;
+}
+
+.answer {
+    display: none;
+    background: white;
+    width: 80%;
+    margin: auto;
+    padding: 5px 0;
+}
+
+/* Footer */
+footer {
+    background: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+
+    .section {
+        padding: 25px 10px;
+    }
+
+    #slide {
+        width: 95%;
+        height: 220px;
+    }
+
+    .home {
+        height: 300px;
+    }
 }
