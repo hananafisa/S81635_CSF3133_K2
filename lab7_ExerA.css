@@ -1,0 +1,484 @@
+
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E8F8FA;
+    color: #16465C;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    color: #087E9B;
+}
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+
+/* =====================================
+   SIDE NAVIGATION
+===================================== */
+
+.side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background-color: #063B5C;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+
+.side-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 13px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    background-color: #16B8CC;
+    color: #063B5C;
+    padding-left: 22px;
+}
+
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.main-content {
+    margin-left: 220px;
+}
+
+
+/* =====================================
+   BANNER WITH TRANSPARENT TEXT
+===================================== */
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    padding: 35px 25px;
+    text-align: center;
+    color: white;
+
+    /* Semi-transparent ocean blue background */
+    background-color: rgba(6, 59, 92, 0.75);
+
+    border-radius: 15px;
+}
+
+.banner-text h1 {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.banner-text p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.banner-button {
+    display: inline-block;
+    padding: 11px 25px;
+    background-color: #FFFFFF;
+    color: #063B5C;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-button:hover {
+    background-color: #8DE3E8;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.intro {
+    background-color: #FFFFFF;
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    max-width: 800px;
+    margin: 12px auto;
+    font-size: 16px;
+}
+
+
+/* =====================================
+   SLIDESHOW
+===================================== */
+
+.gallery {
+    background-color: #DDF4F7;
+}
+
+.gallery h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.gallery p {
+    margin-bottom: 25px;
+}
+
+.slideshow-container {
+    position: relative;
+    max-width: 800px;
+    height: 400px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(6, 59, 92, 0.18);
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    animation: fade 1s;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    color: white;
+    background-color: rgba(6, 59, 92, 0.75);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.slide-dots {
+    margin-top: 20px;
+}
+
+.dot {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    margin: 5px;
+    background-color: #8DE3E8;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dot:hover,
+.dot.active {
+    background-color: #087E9B;
+    transform: scale(1.2);
+}
+
+
+/* =====================================
+   PROGRESS BAR
+===================================== */
+
+.progress-section {
+    background-color: #FFFFFF;
+}
+
+.progress-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.progress-container {
+    max-width: 700px;
+    height: 30px;
+    margin: 30px auto 15px;
+    background-color: #D5EDF1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #16B8CC,
+        #087E9B,
+        #063B5C
+    );
+    color: white;
+    text-align: center;
+    line-height: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: width 0.5s ease;
+}
+
+#progress-message {
+    margin: 15px 0;
+    font-weight: bold;
+    color: #087E9B;
+}
+
+.progress-buttons button {
+    padding: 12px 25px;
+    margin: 8px;
+    border: none;
+    border-radius: 25px;
+    background-color: #087E9B;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.progress-buttons button:hover {
+    background-color: #063B5C;
+    transform: translateY(-3px);
+}
+
+.progress-buttons button:disabled {
+    background-color: #8DE3E8;
+    color: #063B5C;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =====================================
+   FAQ COLLAPSIBLE
+===================================== */
+
+.faq-section {
+    background-color: #DDF4F7;
+}
+
+.faq-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.faq-section > p {
+    margin-bottom: 25px;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+    text-align: left;
+}
+
+.collapsible {
+    width: 100%;
+    padding: 16px 20px;
+    margin: 7px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: #087E9B;
+    color: white;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.collapsible:hover {
+    background-color: #16B8CC;
+    color: #063B5C;
+}
+
+.collapsible span {
+    font-size: 22px;
+}
+
+.content {
+    display: none;
+    padding: 18px 20px;
+    margin-bottom: 10px;
+    background-color: #FFFFFF;
+    color: #16465C;
+    border-left: 4px solid #16B8CC;
+    border-radius: 0 0 8px 8px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    padding: 35px 20px;
+    background-color: #063B5C;
+    color: white;
+    text-align: center;
+}
+
+.footer h2 {
+    color: #8DE3E8;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   SLIDESHOW ANIMATION
+===================================== */
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .side-nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .side-nav a {
+        margin: 3px;
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .banner {
+        height: 380px;
+    }
+
+    .banner-text h1 {
+        font-size: 28px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .slideshow-container {
+        height: 300px;
+    }
+}
+
+
+@media screen and (max-width: 450px) {
+
+    .banner {
+        height: 330px;
+    }
+
+    .banner-text {
+        width: 90%;
+        padding: 22px 15px;
+    }
+
+    .banner-text h1 {
+        font-size: 23px;
+    }
+
+    .banner-text p {
+        font-size: 14px;
+    }
+
+    .slideshow-container {
+        height: 230px;
+    }
+
+    .progress-buttons button {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    .collapsible {
+        font-size: 14px;
+    }
+}

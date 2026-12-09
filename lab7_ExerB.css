@@ -1,0 +1,269 @@
+
+/* GENERAL PAGE STYLE */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    scroll-behavior: smooth;
+}
+
+/* SIDE NAVIGATION */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #172554;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* NAVIGATION HOVER EFFECT */
+.sidebar a:hover {
+    background-color: #2563eb;
+    padding-left: 30px;
+}
+
+/* BANNER SECTION */
+.banner {
+    position: relative;
+    margin-left: 180px;
+    height: 350px;
+}
+
+.banner img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* SEMI-TRANSPARENT TEXT OVERLAY */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.55);
+    width: 80%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* CONTENT SECTIONS */
+.section {
+    margin-left: 180px;
+    padding: 30px;
+}
+
+.section h2 {
+    color: #172554;
+}
+
+/* COACH PROFILE CARD */
+.profile-card {
+    background-color: white;
+    max-width: 350px;
+    padding: 25px;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-card h3 {
+    color: #172554;
+}
+
+.profile-card h4 {
+    color: #2563eb;
+}
+
+.profile-card p {
+    line-height: 1.6;
+}
+
+/* SOCIAL MEDIA LINKS */
+.social-links a {
+    display: inline-block;
+    color: #2563eb;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* CONTACT BUTTON */
+.contact-button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.contact-button:hover {
+    background-color: #172554;
+}
+
+/* FORM BACKGROUND IMAGE */
+.form-background {
+    background-image: url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1600");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 15px;
+    border-radius: 10px;
+}
+
+/* FORM CONTAINER */
+.form-box {
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+}
+
+/* FORM LABELS */
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* FORM INPUTS */
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* SUBMIT BUTTON */
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #172554;
+}
+
+/* PROGRESS BAR */
+.progress-container {
+    width: 100%;
+    height: 25px;
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #22c55e;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+    transition: width 0.3s;
+}
+
+/* SUCCESS MESSAGE */
+#successMessage {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    margin-left: 180px;
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 110px;
+    }
+
+    .sidebar a {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+
+    .banner,
+    .section,
+    footer {
+        margin-left: 110px;
+    }
+
+    .banner-text h1 {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .sidebar {
+        width: 85px;
+    }
+
+    .sidebar h2 {
+        font-size: 13px;
+    }
+
+    .sidebar a {
+        font-size: 11px;
+        padding: 12px 5px;
+    }
+
+    .banner,
+    .section,
+    footer {
+        margin-left: 85px;
+    }
+
+    .form-box {
+        padding: 15px;
+    }
+}
